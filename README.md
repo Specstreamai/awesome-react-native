@@ -254,6 +254,7 @@ Tools for building React Native apps with AI agents, and for putting AI inside y
 - [react-native-inappbrowser](https://github.com/proyecto26/react-native-inappbrowser) - In-app browser using Chrome Custom Tabs and SFSafariViewController.
 - [react-native-web](https://github.com/necolas/react-native-web) - Run React Native components and APIs on the web.
 - [Solito](https://github.com/nandorojo/solito) - React Native + Next.js, unified navigation for universal apps.
+- [SpecStream](https://specstream.ai/data) - Live web data engine with 922M+ public entity records, structured datasets, and Web Search / Extract APIs.
 
 ### Other Platforms
 
